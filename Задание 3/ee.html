@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Буква "E"</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .gallery {
+      width: 700px;
+      margin: 30px auto;
+      background: #fff;
+      border: 1px solid black;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 25px;
+      font-size: 40px;
+    }
+
+    .main-image {
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-top: 1px solid #000000;
+      border-bottom: 1px solid #000000;
+    }
+
+    .dopols {
+      display: flex;
+    }
+
+    .dopol {
+      width: 20%;
+      border-right: 1px solid #000000;
+      padding: 10px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .dopol img {
+      width: 70px;
+      height: 50px;
+    }
+
+    .dopol:hover {
+      background: #8f8e8d;
+    }
+
+    .dopol.active {
+      background: #401447;
+    }
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <h1>ABC</h1>
+
+    <div class="main-image">
+      <img src="./images/e.jpg" alt="E" />
+    </div>
+
+    <div class="dopols">
+      <a class="dopol" href="./aa.html"><img src="./images/a.jpg" alt="A" /></a>
+      <a class="dopol" href="./bb.html"><img src="./images/b.jpg" alt="B" /></a>
+      <a class="dopol" href="./cc.html"><img src="./images/c.jpg" alt="C" /></a>
+      <a class="dopol" href="./dd.html"><img src="./images/d.jpg" alt="D" /></a>
+      <a class="dopol active" href="./ee.html"><img src="./images/e.jpg" alt="E" /></a>
+      <a class="dopol" href="./ff.html"><img src="./images/f.jpg" alt="F" /></a>
+    </div>
+  </div>
+</body>
+</html>
